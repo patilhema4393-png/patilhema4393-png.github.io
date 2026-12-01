@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patil Hemalatha | Web Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        header {
+            background: #1e293b;
+            padding: 3rem 10%;
+            text-align: center;
+            border-bottom: 2px solid #38bdf8;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #38bdf8;
+        }
+        header p {
+            font-size: 1.15rem;
+            color: #cbd5e1;
+            margin-top: 0.5rem;
+        }
+        .btn-group {
+            margin-top: 1.5rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.7rem 1.5rem;
+            margin: 0.3rem;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #0284c7;
+            color: #fff;
+        }
+        section {
+            padding: 3rem 10%;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: #38bdf8;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #38bdf8;
+            padding-left: 10px;
+        }
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: #1e293b;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+        }
+        .card h3 {
+            color: #f8fafc;
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #1e293b;
+            color: #94a3b8;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hi, I'm Patil Hemalatha</h1>
+        <p>Web Developer | CSE & BBA Student at Ashoka Women's Engineering College</p>
+        <div class="btn-group">
+            <a href="https://github.com/patilhema4393-png" target="_blank" class="btn">GitHub</a>
+            <a href="https://www.linkedin.com/in/patil-hemalatha-551551399" target="_blank" class="btn">LinkedIn</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                Hello! I'm Hemalatha, pursuing a unique combination of Computer Science & Engineering (CSE) and Bachelor of Business Administration (BBA). 
+                As a passionate Web Developer, I love bridging technical efficiency with smart business and product thinking to build clean, user-friendly web applications.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="card">
+                <h3>Frontend Development</h3>
+                <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="card">
+                <h3>Tools & Platforms</h3>
+                <p>Git, GitHub, VS Code, Glide, Google Sheets</p>
+            </div>
+            <div class="card">
+                <h3>Core Strengths</h3>
+                <p>Web Design, Product Thinking, Tech & Business Integration</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="card">
+                <h3>Personal Portfolio Website</h3>
+                <p>A responsive developer portfolio built using HTML5 and CSS3, hosted live on GitHub Pages to showcase my technical skills and projects.</p>
+                <a href="https://github.com/patilhema4393-png" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
+            <div class="card">
+                <h3>Student Expense Tracker App</h3>
+                <p>A real-time personal finance tracker built with Glide and Google Sheets that logs daily expenses in Rupees, auto-syncs to the cloud, and categorizes spending.</p>
+                <a href="https://www.linkedin.com/in/patil-hemalatha-551551399" target="_blank" class="project-link">View Project Post →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Patil Hemalatha. Built with HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
